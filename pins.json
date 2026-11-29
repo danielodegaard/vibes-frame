@@ -1,8 +1,50 @@
 {
   "board": "Vibes",
   "boardUrl": "https://www.pinterest.com/danielodegaard/vibes/",
-  "updatedAt": "2026-11-28T16:50:55Z",
+  "updatedAt": "2026-11-29T03:43:18Z",
   "pins": [
+    {
+      "id": "478155685464585030",
+      "width": 564,
+      "height": 752,
+      "color": "#a47862",
+      "src": "https://i.pinimg.com/1200x/77/4b/50/774b50b410ac967ea22d6078af1cae5b.jpg"
+    },
+    {
+      "id": "478155685464585017",
+      "width": 564,
+      "height": 564,
+      "color": "#302f26",
+      "src": "https://i.pinimg.com/1200x/83/fc/43/83fc4360486f0ab9ea506848109e98c4.jpg"
+    },
+    {
+      "id": "478155685464585009",
+      "width": 564,
+      "height": 1002,
+      "color": "#2a393b",
+      "src": "https://i.pinimg.com/1200x/59/14/0d/59140d9aacdf01a3e255e83e85288163.jpg"
+    },
+    {
+      "id": "478155685464585008",
+      "width": 564,
+      "height": 681,
+      "color": "#a4b6ad",
+      "src": "https://i.pinimg.com/1200x/ba/2a/1f/ba2a1fe73fc922737e04f10b993b890b.jpg"
+    },
+    {
+      "id": "478155685464584176",
+      "width": 564,
+      "height": 813,
+      "color": "#7c8564",
+      "src": "https://i.pinimg.com/1200x/66/41/1b/66411b10fe66e7fb147900225dc29ba1.jpg"
+    },
+    {
+      "id": "478155685464584180",
+      "width": 564,
+      "height": 632,
+      "color": "#ffffff",
+      "src": "https://i.pinimg.com/1200x/7f/ea/88/7fea882d68521d253b844d2c7a54a64c.jpg"
+    },
     {
       "id": "478155685464581707",
       "width": 564,
