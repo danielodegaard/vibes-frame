@@ -1,8 +1,29 @@
 {
   "board": "Vibes",
   "boardUrl": "https://www.pinterest.com/danielodegaard/vibes/",
-  "updatedAt": "2026-12-30T07:52:43Z",
+  "updatedAt": "2027-01-02T11:25:20Z",
   "pins": [
+    {
+      "id": "478155685464823906",
+      "width": 564,
+      "height": 752,
+      "color": "#4d607d",
+      "src": "https://i.pinimg.com/1200x/4a/43/5f/4a435f84de3bad61e94877764cfb12cf.jpg"
+    },
+    {
+      "id": "478155685464823850",
+      "width": 564,
+      "height": 705,
+      "color": "#46412b",
+      "src": "https://i.pinimg.com/1200x/fb/6a/0f/fb6a0f0c4f52afed490c6ea803d0e54e.jpg"
+    },
+    {
+      "id": "478155685464823849",
+      "width": 564,
+      "height": 1002,
+      "color": "#89887a",
+      "src": "https://i.pinimg.com/1200x/23/6f/02/236f029e8be0c2be26cd96ef023393a6.jpg"
+    },
     {
       "id": "478155685464800665",
       "width": 564,
